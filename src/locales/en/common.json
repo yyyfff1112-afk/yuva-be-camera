@@ -1,0 +1,126 @@
+{
+  "app": {
+    "name": "YUVA BE Camera",
+    "shortName": "YUVA Camera"
+  },
+  "nav": {
+    "home": "Home",
+    "camera": "Camera",
+    "gallery": "Gallery",
+    "editor": "Editor",
+    "filters": "Filters",
+    "projects": "Projects",
+    "settings": "Settings",
+    "help": "Help Center",
+    "about": "About",
+    "expandSidebar": "Expand sidebar",
+    "collapseSidebar": "Collapse sidebar"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "retry": "Retry",
+    "confirm": "Confirm"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "errors": {
+    "genericTitle": "Something went wrong",
+    "genericBody": "This screen ran into an unexpected error. You can try again or go back home.",
+    "offlineTitle": "You're offline",
+    "offlineBody": "Some features may be limited until your connection returns."
+  },
+  "language": {
+    "label": "Language"
+  },
+  "placeholder": {
+    "roadmapTitle": "Coming in",
+    "camera": {
+      "description": "The capture pipeline, device permissions, and photo/video modes live here once the Camera Engine is built."
+    },
+    "gallery": {
+      "description": "Albums, search, thumbnails, and the media viewer live here once the Gallery Engine is built."
+    },
+    "editor": {
+      "description": "The canvas, adjustment tools, layers, and export pipeline live here once the Photo Editor is built."
+    },
+    "filters": {
+      "description": "Built-in, premium, and custom filters — including the signature Tulip Bloom look — live here once the Filter Engine is built."
+    },
+    "projects": {
+      "description": "Saved editing sessions and exports live here once the project system is built alongside the editor."
+    }
+  },
+  "settings": {
+    "appearance": {
+      "title": "Appearance",
+      "description": "Choose how YUVA BE Camera looks on this device."
+    },
+    "language": {
+      "description": "Choose the language used throughout the app."
+    }
+  },
+  "help": {
+    "intro": "Answers to the most common questions about YUVA BE Camera.",
+    "faq": {
+      "gettingStarted": {
+        "question": "What can I do right now?",
+        "answer": "The foundation and application shell are live — theming, localization, and navigation all work end-to-end. Camera, editing, filters, and gallery features arrive in the upcoming build stages."
+      },
+      "offline": {
+        "question": "Does the app work offline?",
+        "answer": "YUVA BE Camera is built offline-first. Once installed, the app shell keeps working without a connection; a banner lets you know if you lose connectivity."
+      },
+      "languages": {
+        "question": "What languages are supported?",
+        "answer": "English and Arabic are supported today, including full right-to-left layout for Arabic. More languages can be added to the locales folder."
+      },
+      "support": {
+        "question": "How do I report a problem?",
+        "answer": "This build doesn't yet have a live support channel — that arrives with the production and deployment stage."
+      }
+    }
+  },
+  "about": {
+    "tagline": "A premium camera, editing, and imaging platform.",
+    "organizationTitle": "Organization",
+    "developerTitle": "Developer",
+    "stackTitle": "Built with",
+    "stackDescription": "The technologies powering the app shell and design system."
+  },
+  "legal": {
+    "title": "Legal",
+    "disclaimer": "This is placeholder legal copy for the foundation stage and is not a binding agreement.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "body": "The full privacy policy, covering what data is processed locally on-device versus any future cloud sync, is finalized during the production and deployment stage."
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "body": "The full terms of service are finalized during the production and deployment stage."
+    }
+  },
+  "commandPalette": {
+    "label": "Command palette",
+    "placeholder": "Search or jump to...",
+    "noResults": "No matching pages"
+  },
+  "pwa": {
+    "updateAvailable": {
+      "title": "Update available",
+      "description": "A new version of YUVA BE Camera is ready.",
+      "action": "Reload"
+    },
+    "offlineReady": {
+      "title": "Ready for offline use",
+      "description": "YUVA BE Camera has been cached and will keep working without a connection."
+    }
+  },
+  "a11y": {
+    "skipToContent": "Skip to content"
+  }
+}

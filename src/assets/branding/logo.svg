@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Gold gradient for the Y logo -->
+  <defs>
+    <linearGradient id="yuvGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a86c;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#b8952f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b6f47;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Left arm of Y -->
+  <path
+    d="M 30 20 Q 25 45 35 60 L 50 75"
+    stroke="url(#yuvGradient)"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Right arm of Y -->
+  <path
+    d="M 90 20 Q 95 45 85 60 L 70 75"
+    stroke="url(#yuvGradient)"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Vertical stem of Y -->
+  <path
+    d="M 60 75 L 60 105"
+    stroke="url(#yuvGradient)"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  
+  <!-- Inner accent lines for depth -->
+  <path
+    d="M 38 50 Q 50 65 55 75"
+    stroke="url(#yuvGradient)"
+    stroke-width="3"
+    opacity="0.6"
+    stroke-linecap="round"
+  />
+  
+  <path
+    d="M 82 50 Q 70 65 65 75"
+    stroke="url(#yuvGradient)"
+    stroke-width="3"
+    opacity="0.6"
+    stroke-linecap="round"
+  />
+</svg>

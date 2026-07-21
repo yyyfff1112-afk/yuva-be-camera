@@ -1,0 +1,63 @@
+/**
+ * Runtime theme tokens.
+ *
+ * Tailwind's `ink`/`paper`/`gold` scales (tailwind.config.ts) are the source
+ * of truth for the raw palette. These CSS variables remap that palette into
+ * semantic roles ("surface", "text", "border"...) so components never
+ * hard-code light/dark logic — they just consume the semantic variable, and
+ * `[data-theme]` on <html> flips every one of them at once.
+ */
+
+:root,
+[data-theme='light'] {
+  --color-surface: theme('colors.paper.50');
+  --color-surface-raised: theme('colors.paper.100');
+  --color-surface-sunken: theme('colors.paper.200');
+  --color-border: theme('colors.paper.300');
+
+  --color-text-primary: theme('colors.ink.900');
+  --color-text-secondary: theme('colors.ink.500');
+  --color-text-inverse: theme('colors.paper.50');
+
+  --color-accent: theme('colors.gold.600');
+  --color-accent-soft: theme('colors.gold.200');
+
+  --glass-bg: rgba(252, 252, 251, 0.6);
+  --glass-border: rgba(11, 11, 12, 0.08);
+  --glass-shadow: theme('boxShadow.glass-light');
+}
+
+[data-theme='dark'] {
+  --color-surface: theme('colors.ink.950');
+  --color-surface-raised: theme('colors.ink.800');
+  --color-surface-sunken: theme('colors.ink.900');
+  --color-border: theme('colors.ink.600');
+
+  --color-text-primary: theme('colors.paper.50');
+  --color-text-secondary: theme('colors.ink.200');
+  --color-text-inverse: theme('colors.ink.950');
+
+  --color-accent: theme('colors.gold.400');
+  --color-accent-soft: theme('colors.gold.800');
+
+  --glass-bg: rgba(19, 19, 22, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: theme('boxShadow.glass-dark');
+}
+
+/* Theme transitions are instant on load, animated on user toggle — see
+   ThemeProvider, which adds this class only after first paint. */
+.theme-transition,
+.theme-transition * {
+  transition:
+    background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-transition,
+  .theme-transition * {
+    transition: none !important;
+  }
+}
